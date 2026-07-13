@@ -57,6 +57,16 @@ class BaseScreen(ABC):
         message = "Please provide a valid Chess ID (XXNNNNN)!"
         return self.input_regexp(chess_rgxp, message, **kwargs)
 
+    def input_date(self, **kwargs):
+        """Utility function to get a date string (no future-date restriction)."""
+        while True:
+            value = self.input_string(**kwargs)
+            try:
+                datetime.strptime(value, "%d-%m-%Y")
+                return value
+            except ValueError:
+                print("Please provide a valid date (dd-mm-yyyy)!")
+
     def input_birthday(self, **kwargs):
         """Utility function to get a date string"""
         while True:
