@@ -1,0 +1,99 @@
+{
+    "name": "SummerFun26",
+    "venue": "wildflower",
+    "dates": {
+        "from": "12-07-2026",
+        "to": "13-07-2026"
+    },
+    "number_of_rounds": 4,
+    "current_round": null,
+    "completed": true,
+    "players": [
+        "PB43166",
+        "OW14240",
+        "FQ87503",
+        "IV51506"
+    ],
+    "rounds": [
+        [
+            {
+                "players": [
+                    "IV51506",
+                    "PB43166"
+                ],
+                "completed": true,
+                "winner": "IV51506",
+                "tie": false
+            },
+            {
+                "players": [
+                    "OW14240",
+                    "FQ87503"
+                ],
+                "completed": true,
+                "winner": null,
+                "tie": true
+            }
+        ],
+        [
+            {
+                "players": [
+                    "IV51506",
+                    "OW14240"
+                ],
+                "completed": true,
+                "winner": "OW14240",
+                "tie": false
+            },
+            {
+                "players": [
+                    "FQ87503",
+                    "PB43166"
+                ],
+                "completed": true,
+                "winner": "FQ87503",
+                "tie": false
+            }
+        ],
+        [
+            {
+                "players": [
+                    "OW14240",
+                    "PB43166"
+                ],
+                "completed": true,
+                "winner": "OW14240",
+                "tie": false
+            },
+            {
+                "players": [
+                    "FQ87503",
+                    "IV51506"
+                ],
+                "completed": true,
+                "winner": "FQ87503",
+                "tie": false
+            }
+        ],
+        [
+            {
+                "players": [
+                    "OW14240",
+                    "FQ87503"
+                ],
+                "completed": true,
+                "winner": "OW14240",
+                "tie": false
+            },
+            {
+                "players": [
+                    "IV51506",
+                    "PB43166"
+                ],
+                "completed": true,
+                "winner": "PB43166",
+                "tie": false
+            }
+        ]
+    ]
+}
